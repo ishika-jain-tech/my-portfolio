@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Personal Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Ishika Jain</h1>
+
+        <nav>
+            <a href="#about">About</a>
+            <a href="#education">Education</a>
+            <a href="#skills">Skills</a>
+            <a href="#projects">Projects</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <section id="about">
+        <h2>About Me</h2>
+        <p>
+            Hello! I am a computer science student.
+            I am interested in learning programming
+            and web development.
+        </p>
+
+        <button onclick="showMore()">Show More</button>
+
+        <p id="moreInfo" style="display:none;">
+            I enjoy learning new technologies.
+        </p>
+    </section>
+
+    <section id="education">
+        <h2>Education</h2>
+        <p>B.Tech in Computer Science</p>
+        <p>College: KIET Dreamed to be University</p>
+        <p>School: Lovely Public Senior Secondary School</p>
+    </section>
+
+    <section id="skills">
+        <h2>My Skills</h2>
+        <ul>
+            <li>HTML & CSS</li>
+            <li>Drawing </li>
+            <li>python programming</li>
+            <li>SQL</li>
+            <li>Communication Skills</li>
+        </ul>
+    </section>
+
+    <section id="projects">
+        <h2>My Projects</h2>
+
+        <div class="project">
+            <h3>Personal Portfolio</h3>
+            <p>A website to showcase my skills and education.</p>
+        </div>
+
+        <div class="project">
+            <h3>Old Age Home Management System </h3>
+            <p>A basic system to manage old age home records.</p>
+        </div>
+
+        <div class="project">
+            <h3>Student Management System</h3>
+            <p>A project to manage student information.</p>
+        </div>
+    </section>
+
+    <section id="contact">
+        <h2>Contact Me</h2>
+
+        <form id="contactForm" onsubmit="return validateForm()">
+
+            <input type="text" id="name"
+                   placeholder="Enter your name" required>
+
+            <input type="email" id="email"
+                   placeholder="Enter your email" required>
+
+            <textarea id="message"
+                      placeholder="Enter your message"
+                      required></textarea>
+
+            <button type="submit">Submit</button>
+
+        </form>
+
+        <p id="confirmation"></p>
+    </section>
+
+    <footer>
+        <p>My Personal Portfolio</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
